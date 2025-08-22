@@ -14,4 +14,4 @@ While there is only one grenade launcher, the variety comes from its ammo types.
 
 Important Notes
 
-Guns can be loaded and unloaded just like bundles. Certain guns have a bloom mechanic, causing them to lose accuracy with rapid use. All guns and gun-related items can be crafted with use of the lathe, LMod's new workstation.
+Guns can be loaded and unloaded just like bundles. Certain guns have a bloom mechanic, causing them to lose accuracy with rapid use. All guns and gun-related items can be crafted with use of the [lathe](https://github.com/NobodyCareWho/LinkMod/wiki/Lathe), LMod's new workstation.
